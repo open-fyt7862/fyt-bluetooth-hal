@@ -1,0 +1,18 @@
+// SPDX-License-Identifier: Apache-2.0
+// Pure, host-testable transport logic shared by the future Android Bluetooth HAL wrapper.
+
+cc_library_static {
+    name: "libfytbt_core",
+    vendor_available: true,
+    host_supported: true,
+    srcs: ["core/H4Framer.cpp"],
+    export_include_dirs: ["core"],
+    cflags: [
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-Wshadow",
+        "-Wconversion",
+        "-Wno-sign-conversion",
+    ],
+}

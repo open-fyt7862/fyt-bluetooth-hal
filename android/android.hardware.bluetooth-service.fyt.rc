@@ -1,0 +1,6 @@
+service vendor.bluetooth-fyt /vendor/bin/hw/android.hardware.bluetooth-service.fyt
+    class hal
+    user bluetooth
+    group bluetooth system wakelock
+    capabilities BLOCK_SUSPEND SYS_NICE
+    task_profiles ProcessCapacityHigh HighPerformance
